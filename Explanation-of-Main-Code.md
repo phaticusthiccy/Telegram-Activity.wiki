@@ -6,7 +6,7 @@ The main output of the application is the user's Telegram profile status, which 
 
 ***
 
-To achieve its purpose, the code follows this logic:
+### To achieve its purpose, the code follows this logic:
 
 The user interface is created using Tkinter, with various widgets such as entry fields, listboxes, and buttons.
 
@@ -21,9 +21,9 @@ If a game is running, the application calculates the elapsed time since the game
 If no game is running, the application sets the user's Telegram profile status to the default biography entered by the user.
 The application runs in an asynchronous event loop, updating the Telegram profile status every 60 seconds and periodically updating the GUI to keep it responsive.
 
-Important logic flows and data transformations:
-
 ***
+
+### Important logic flows and data transformations:
 
 The `find_process_name` function is used to find the process name corresponding to a given game name by searching through the loaded process mapping.
 
