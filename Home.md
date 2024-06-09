@@ -12,7 +12,14 @@
 
 ***
 
-## Desktop Shortcut (Masaüstü Kısayolu)
+## Windows Desktop Shortcut (Windows Masaüstü Kısayolu)
 
-[English](https://github.com/phaticusthiccy/Telegram-Activity/wiki/How-to-Create-Desktop-Shortcut) // 
-[Türkçe](https://github.com/phaticusthiccy/Telegram-Activity/wiki/Masa%C3%BCst%C3%BC-K%C4%B1sayolu-Nas%C4%B1l-Olu%C5%9Fturulur)
+[English](https://github.com/phaticusthiccy/Telegram-Activity/wiki/How-to-Create-Windows-Desktop-Shortcut) // 
+[Türkçe](https://github.com/phaticusthiccy/Telegram-Activity/wiki/Windows-Masa%C3%BCst%C3%BC-K%C4%B1sayolu-Nas%C4%B1l-Olu%C5%9Fturulur)
+
+***
+
+## Linux Desktop Shortcut (Linux Masaüstü Kısayolu)
+
+[English](https://github.com/phaticusthiccy/Telegram-Activity/wiki/How-to-Create-Linux-Desktop-Shortcut) // 
+[Türkçe](https://github.com/phaticusthiccy/Telegram-Activity/wiki/Linux-Masa%C3%BCst%C3%BC-K%C4%B1sayolu-Nas%C4%B1l-Olu%C5%9Fturulur)
